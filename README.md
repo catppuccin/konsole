@@ -23,9 +23,9 @@
 
 2. In Konsole, either:
 
-2a. Right-click and select **Switch Profile** -> **Catppuccin <flavor>**
+2. a) Right-click and select **Switch Profile** -> **Catppuccin <flavor>**
 
-2b. Press **[Ctrl]** + **[Shift]** + **[,]** to 
+2. b) Press **[Ctrl]** + **[Shift]** + **[,]** to 
 
 ## 💝 Thanks to
 
