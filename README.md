@@ -17,12 +17,15 @@
 
 ## Usage
 
-1. Copy the flavor of your choice from [`themes/`](./themes/) to your user konsole directory (usually `~/.local/share/konsole/`).
-2. Reload Konsole.
-3. Navigate to **Settings** > **Manage Profiles**, then click **New**.
-4. Check **Default Profile**.
-5. Open the **Appearence** tab and select your flavor.
-6. Click **Apply**, then **OK**.
+### Using just
+
+1. Run `just install` to copy the files in [themes](./themes) to `~/.local/share/konsole`. Use the `--no-interactive` option to overwrite destination files (for upgrading).
+
+2. In Konsole, either:
+
+2a. Right-click and select **Switch Profile** -> **Catppuccin <flavor>**
+
+2b. Press **[Ctrl]** + **[Shift]** + **[,]** to 
 
 ## 💝 Thanks to
 
