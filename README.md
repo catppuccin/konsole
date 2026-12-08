@@ -17,12 +17,60 @@
 
 ## Usage
 
-1. Copy the flavor of your choice from [`themes/`](./themes/) to your user konsole directory (usually `~/.local/share/konsole/`).
+Choose one method to install this theme. The personal profile install using
+`just` is recommended, as long as you are careful not to overwrite
+your existing Konsole profile (i.e. pass a unique positional 
+argument `<dest>` to `just clone`).
+
+### Using just
+
+#### Basic install
+
+1. Run `$ just install` to copy the files in [themes](./themes) to
+   `~/.local/share/konsole`. Use the `--no-interactive` option to
+   overwrite destination files (for example, to upgrade).
+
 2. Reload Konsole.
-3. Navigate to **Settings** > **Manage Profiles**, then click **New**.
-4. Check **Default Profile**.
+
+3. In Konsole, open the context menu (right-click) and select **Switch
+   Profile** → **Catppuccin `<flavor`>**.
+
+#### Personal profile install
+
+1. Run `$ just install` to copy the files in [themes](./themes) to
+   `~/.local/share/konsole`. Use the `--no-interactive` option to
+   overwrite destination files (for example, to upgrade).
+
+2. Run `$ just clone <flavor> <dest>`. See `$ just --usage clone` for 
+   more information.
+
+3. Reload Konsole.
+
+4. In Konsole, open the context menu (right-click) and select **Switch
+   Profile** → **<`Dest>`**.
+
+5. Optionally, adjust this new profile to your liking.
+
+### Manually
+
+#### Installing the colorschemes to a new profile
+
+1. Copy the flavors from [themes](./themes) to your user Konsole directory
+   (usually `~/.local/share/konsole`): `$ cp ./themes/*.colorscheme
+   ~/.local/share/konsole`.
+
+2. Reload Konsole.
+
+3. Navigate to **Settings** → **Manage Profiles**, then click **New** or
+   select an existing profile.
+
+4. (optional) Check **Default Profile**.
+
 5. Open the **Appearence** tab and select your flavor.
-6. Click **Apply**, then **OK**.
+
+6. (optional) Open the **Cursor** tab and click **Custom cursor color** then set **Cursor** and **Text** according to [the palette](https://catppuccin.com/palette/) and [the style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md#terminals/) (Rosewater/Crust or Rosewater/Base).
+
+7. Click **Apply**, then **OK**.
 
 ## 💝 Thanks to
 
