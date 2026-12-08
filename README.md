@@ -19,7 +19,7 @@
 
 Choose one method to install this theme. The personal profile install using
 `just` is recommended, as long as you are careful not to overwrite
-your existing Konsole profile (i.e. pass a unique positinoal 
+your existing Konsole profile (i.e. pass a unique positional 
 argument `<dest>` to `just clone`).
 
 ### Using just
@@ -33,7 +33,7 @@ argument `<dest>` to `just clone`).
 2. Reload Konsole.
 
 3. In Konsole, open the context menu (right-click) and select **Switch
-   Profile** -> **Catppuccin <flavor>**.
+   Profile** → **Catppuccin `<flavor`>**.
 
 #### Personal profile install
 
@@ -47,7 +47,7 @@ argument `<dest>` to `just clone`).
 3. Reload Konsole.
 
 4. In Konsole, open the context menu (right-click) and select **Switch
-   Profile** -> **<Dest>**.
+   Profile** → **<`Dest>`**.
 
 5. Optionally, adjust this new profile to your liking.
 
@@ -61,14 +61,14 @@ argument `<dest>` to `just clone`).
 
 2. Reload Konsole.
 
-3. Navigate to **Settings** -> **Manage Profiles**, then click **New** or
+3. Navigate to **Settings** → **Manage Profiles**, then click **New** or
    select an existing profile.
 
 4. (optional) Check **Default Profile**.
 
 5. Open the **Appearence** tab and select your flavor.
 
-6. (optional) Open the **Cursor** tab and click **Custom cursor color** then set **Cursor** and **Text** according to [the palette][https://catppuccin.com/palette/] and [the style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md#terminals/) (Rosewater/Crust or Rosewater/Base).
+6. (optional) Open the **Cursor** tab and click **Custom cursor color** then set **Cursor** and **Text** according to [the palette](https://catppuccin.com/palette/) and [the style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md#terminals/) (Rosewater/Crust or Rosewater/Base).
 
 7. Click **Apply**, then **OK**.
 
