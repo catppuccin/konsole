@@ -42,6 +42,6 @@ Color={{ self::rgb(color=text) }}
 [General]
 Blur=false
 ColorRandomization=false
-Description=Catppuccin {{ flavor.name }}
+Description={{ flavor.emoji }} Catppuccin {{ flavor.name }}
 Opacity=1
 Wallpaper=

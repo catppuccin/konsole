@@ -1,0 +1,28 @@
+---
+whiskers:
+    version: "^2.10.0"
+    matrix:
+        - flavor
+    filename: "themes/catppuccin-{{ flavor.identifier }}.profile"
+---
+{%- macro rgb(color) -%}
+{{ color.rgb.r }},{{ color.rgb.g }},{{color.rgb.b }}
+{%- endmacro -%}
+
+[General]
+Parent=FALLBACK
+Name={{ flavor.emoji }} Catppuccin {{ flavor.name }}
+
+[Appearance]
+ColorScheme=catppuccin-{{ flavor.identifier }}
+
+[Cursor Options]
+CustomCursorColor={{ self::rgb(color=rosewater) }}
+{# According to the style guide, the text under the cursor changes colour
+between latte and the dark themes #}
+{% if flavor.identifier != "latte" %}
+CustomCursorTextColor={{ self::rgb(color=crust) }}
+{% else %}
+CustomCursorTextColor={{ self::rgb(color=base) }}
+{% endif %}
+UseCustomCursorColor=true
